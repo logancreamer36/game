@@ -1,2 +1,8 @@
 A simple game in python using pygame,
 some libraries heavily copied from http://eli.thegreenplace.net/2009/02/13/writing-a-game-in-python-with-pygame-part-iv/
+Requires Python 3 and pygame 2:
+
+    pip install pygame
+    python3 game.py
+
+Controls: Space pauses, G toggles the grid, click the text bar at the bottom to type.
